@@ -14,6 +14,23 @@ CampusFlow is a student-focused productivity platform that brings essential acad
 
 The application features a React-based frontend, a Node.js and Express backend, and MongoDB for data persistence.
 
+## Screenshots
+
+### Dashboard
+![CampusFlow Dashboard](screenshots/dashboard.png)
+
+### Task Management
+![Task Management](screenshots/tasks.png)
+
+### Subject Management
+![Subject Management](screenshots/subjects.png)
+
+### Attendance Tracking
+![Attendance Tracking](screenshots/attendance.png)
+
+### Placement Tracking
+![Placement Tracking](screenshots/placement.png)
+
 ## Features
 
 - **Dashboard:** Centralised overview of tasks, academic progress, and placement activities.
